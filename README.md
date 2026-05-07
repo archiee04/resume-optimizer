@@ -4,8 +4,8 @@ An AI-powered web application that analyzes resumes against job descriptions to 
 
 Built with **Streamlit**, **spaCy**, **TF-IDF**, and **PyPDF2**.
 
-> **Project by:** Archie Srivastava (102303882) & Nipun Chawla (102303111)  
-> **Department of Artificial Intelligence, Thapar Institute of Engineering & Technology, Patiala**
+> **Project by:** Archie Srivastava 
+> **Department of Computer Science Engineering, Thapar Institute of Engineering & Technology, Patiala**
 
 ---
 
